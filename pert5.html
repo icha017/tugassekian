@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <title>Belajar bootstrap</title>
+ <style>
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+    gap:20px;
+    margin: 20px;
+}
+
+.card{
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0,2);
+    transition: transform 0.2s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    background: #f9f9f9;
+}
+
+.card img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href style="font-family:Luckiest Guy;">Harry Potter</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Houses
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Gryffindor</a></li>
+            <li><a class="dropdown-item" href="#">Hufflepuff</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Ravenclaw</a></li>
+            <li><a class="dropdown-item" href="#">Slytherin</a></li>
+          </ul>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link active" a href="https://www.bing.com/ck/a?!&&p=c9eef2ad44573573d916067fd5e3a0c3a9216aad24969c872a256502ab81e9eeJmltdHM9MTc1OTEwNDAwMA&ptn=3&ver=2&hsh=4&fclid=0ef6ec7d-ec0f-65a2-1382-fa16ed9d64b7&psq=wizarding+world&u=a1aHR0cHM6Ly93d3cuaGFycnlwb3R0ZXIuY29tLw">Masuk</a>
+      </ul>
+      <form class="d-flex" role="search">
+         <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+      </form>
+    </div>
+  </div>
+</nav>
+    <section>
+        <div class= "container">
+            <div class="row">
+                <div class ="col align-self-center">
+                    <h2 style ="font-family:Lobster Two;"> Selamat Datang di Wizarding World</h2>
+                    <p class="mt-3 mb-4">
+                    Film ini merupakan salah satu seri film fantasi terpopuler dan tersukses sepanjang masa, yang diadaptasi dari novel-novel karya J.K. Rowling. 
+                    </p>
+                    <p>Film Harry Potter mengisahkan tentang kehidupan seorang penyihir muda bernama Harry Potter, yang bersama dengan teman-temannya.</p>
+                    <a href="#" class="btn btn-primary">Tonton Sekarang!!</a>
+                </div>
+                <div class ="col d-none d-lg-block d-xl-block">
+                  <img src="img/poster.jpeg" alt="hero image" width="90%" height="100%"></div>
+            </div>
+        </div>
+    </section>
+    <div class="card-container">
+        <div class="card">
+            <img src="img/heri.jpeg" alt="Harry Potter">
+            <h3>Harry James Potter</h3>
+            <p>Ialah protagonis yang dikenal sebagai "Anak Laki-Laki yang Selamat" karena selamat dari serangan Lord Voldemort saat bayi, meninggalkan bekas luka petir di dahinya. </p>
+        </div>
+        <div class="card">
+            <img src="img/hermione.jpeg" alt="Hermione Granger">
+            <h3>Hermione Granger</h3>
+            <p>Teman terbaik Harry, seorang penyihir cerdas dan berdedikasi yang lahir dari keluarga non-penyihir (Muggle)</p>
+        </div>
+        <div class="card">
+            <img src="img/ron.jpeg" alt="Ronald Weasley">
+            <h3>Ronald Weasley</h3>
+            <p>Sahabat terbaik Harry, yang selalu ada untuknya, dan berasal dari keluarga penyihir yang sederhana. </p>
+        </div>
+        <div class="card">
+            <img src="img/voldy.jpeg" alt="Voldemort">
+            <h3>Lord Voldemort</h3>
+            <p>Penyihir jahat yang menjadi musuh bebuyutan Harry, berusaha untuk mendapatkan kembali kekuasaan di dunia sihir. </p>
+        </div>
+        <div class="card">
+            <img src="img/draco.jpeg" alt="Draco Malfoy">
+            <h3>Draco Malfoy</h3>
+            <p>Penyihir berdarah murni yang sombong dan sinis, seorang siswa di asrama Slytherin, dan musuh bebuyutan Harry Potter.</p>
+        </div>
+        <div class="card">
+            <img src="img/snape.jpeg" alt="Severus snape">
+            <h3>Severus Snape</h3>
+            <p>Guru Ramuan dan Pertahanan Terhadap Ilmu Hitam dan sekaligus kepala sekolah di Hogwarts setelah Albus Dumbledore dalam kisah Harry Potter</p>
+        </div>
+        
+    </div>
+    <script src="js/bootstrap.bundle.js"></script>
+    </body>
+    </html>
